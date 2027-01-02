@@ -42,7 +42,7 @@ dd{margin:2px 0 0}
 
 <article id="ar">
 <h1>سياسة الخصوصية لتطبيق رفيق</h1>
-<p class="muted">آخر تحديث: 30 ديسمبر 2026</p>
+<p class="muted">آخر تحديث: 2 يناير 2027</p>
 
 <h2>باختصار</h2>
 <ul>
@@ -67,10 +67,10 @@ dd{margin:2px 0 0}
 <dd><b>لماذا:</b> لتسجيل مصروفاتك.</dd>
 <dd><b>أين:</b> جهازك، وiCloud الخاص بك. لا نحفظ نص الرسالة، ونتجاهل رسائل رموز التحقق.</dd></div>
 <div><dt>الصحة، بإذنك</dt>
-<dd>النوم، والخطوات، ونبض الراحة، ودقائق التمرين، وتغيّر نبض القلب. تأتي من تطبيق «صحة»، أو من Google Health إذا ربطته، أو مما تكتبه بنفسك. ومن تطبيق «صحة» وحده: مسارات مشيك. ومن Google Health وحده: معدل التنفس، والأكسجين، وحرارة الجلد أثناء النوم.</dd>
+<dd>النوم، والخطوات، ونبض الراحة، ونبضك أثناء النوم، وتغيّر نبض القلب، ومعدل التنفس، والأكسجين، ودقائق التمرين ومدة تمارينك، ومسارات مشيك، وحرارة معصمك أثناء النوم من Apple Watch. تأتي من تطبيق «صحة» بعد إذنك، أو مما تكتبه بنفسك. وقد تعرض بعض نسخ TestFlight التجريبية ربطًا مباشرًا بحسابك في Google Health، فتأتي منه القراءات نفسها وحرارة الجلد أثناء النوم، دون مسارات مشيك.</dd>
 <dd><b>ما يكتبه رفيق في «صحة»:</b> وقت زيارتك للنادي ونوع التمرين، وكؤوس الماء. لا يكتب شيئًا حتى تشغّل ذلك بنفسك من إعدادات الصحة، ولكل منهما مفتاح. وإذا تراجعت عن كأس أو حذفت زيارة والمفتاح يعمل، حذفها من «صحة» أيضًا. وإذا أوقفت المفتاح، بقي ما كُتب قبل ذلك في «صحة».</dd>
 <dd><b>لماذا:</b> لملخصك الصحي ومراجعاتك. لا نستخدمها للإعلانات أو التسويق.</dd>
-<dd><b>أين:</b> جهازك فقط، ولا تُحفظ في iCloud. لكن إذا فتحت قسم الصحة للسكرتير الذكي ووافقت، يصل ملخص نومك وتعافيك ونبض الراحة وخطواتك وشربك للماء إلى شركة الذكاء الاصطناعي التي اخترتها، مع كل طلب ترسله.</dd></div>
+<dd><b>أين:</b> جهازك فقط، ولا تُحفظ في iCloud. لكن إذا فتحت قسم الصحة للسكرتير الذكي ووافقت، يصل ملخص نومك وتعافيك ونبض الراحة وخطواتك وشربك للماء إلى شركة الذكاء الاصطناعي التي اخترتها، مع كل طلب ترسله. ولا يدخل في الملخص ما وصل مباشرة من حسابك في Google Health، ولا ما حُسب منه. أما ما كتبه تطبيق Google Health في تطبيق «صحة» فهو من قراءات «صحة»، ويدخل فيه.</dd></div>
 <div><dt>الموقع، بإذنك</dt>
 <dd>الأماكن التي تضيفها، ووقت وصولك إليها ومدة وجودك فيها. وإذا سمحت بالموقع «دائمًا»، يعرف رفيق وصولك حتى وهو مغلق.</dd>
 <dd><b>لماذا:</b> لعرض مهام المكان عند وصولك، وتذكيرك بالأغراض الناقصة عند البقالة، وتسجيل صلاتك في المسجد، وملخص أسبوعك.</dd>
@@ -151,7 +151,7 @@ dd{margin:2px 0 0}
 
 <h3>Google (اختياري)</h3>
 <ul>
-<li><b>Google Health:</b> إذا ربطته، يقرأ رفيق منه نومك ونشاطك ونبضك وتنفسك والأكسجين وحرارة الجلد إلى جهازك مباشرة. الإذن للقراءة فقط، ولا يكتب رفيق فيه شيئًا.</li>
+<li><b>Google Health، في نسخ TestFlight التجريبية فقط:</b> إذا ربطته، يقرأ رفيق منه نومك ونشاطك ونبضك وتنفسك والأكسجين وحرارة الجلد إلى جهازك مباشرة، ليعرض لك نومك وتعافيك ونشاطك. الإذن للقراءة فقط، ولا يكتب رفيق فيه شيئًا. ولا يرسل رفيق هذه القراءات ولا ما يُحسب منها إلى الذكاء الاصطناعي ولا إلى أي شركة أخرى. ويلتزم رفيق في استخدام المعلومات التي يستلمها من Google Health API بـ<a href="https://developers.google.com/health/policies/health-api-developer-user-data-policy">سياسة Google لبيانات المستخدمين في Google Health API</a>، ومنها متطلبات الاستخدام المحدود (Limited Use). أما نسخة App Store فلا تتصل بحسابك في Google Health، وتقرأ ما يكتبه تطبيقه في «صحة» إذا سمحت بذلك.</li>
 <li><b>Google Drive:</b> إذا اخترته مكانًا للحفظ، يرفع رفيق نسخة من بياناتك ومرفقاتها إلى مجلد «Rafeeq Backup» في حسابك، ومعها اللوحات المشتركة التي تنشئها فيه. لا تدخل اليوميات إلا إذا اخترت ذلك. ولا تُرفع أبدًا قراءات الصحة، ولا المفاتيح، ولا التطبيقات التي تحجبها. وإذا حفظت نسخة جديدة مكان نسخة لا يعرفها رفيق، احتفظ بالقديمة في المجلد نفسه حتى تحذفها. يستطيع رفيق فتح ما أنشأه هو في حسابك فقط.</li>
 <li><b>روابط خرائط Google:</b> إذا ألصقت رابطًا منها، يفتحه رفيق ليعرف المكان، فيصل الطلب إلى Google.</li>
 </ul>
@@ -191,7 +191,7 @@ dd{margin:2px 0 0}
 <ul>
 <li><b>الأذونات:</b> من إعدادات iPhone، ثم صفحة رفيق. ولإذن الصحة: من تطبيق «صحة».</li>
 <li><b>الذكاء الاصطناعي:</b> اضغط «سحب الموافقة» في «إعدادات الذكاء والخصوصية».</li>
-<li><b>ChatGPT وGoogle Health:</b> سجّل الخروج أو افصل الربط من رفيق، فنحذف الإذن من جهازك ونطلب من الشركة إنهاءه.</li>
+<li><b>ChatGPT وGoogle Health:</b> سجّل الخروج أو افصل الربط من رفيق، فنحذف الإذن من جهازك ونطلب من الشركة إنهاءه. وتبقى القراءات التي وصلت من Google Health على جهازك حتى تحذف كل بياناتك من رفيق.</li>
 <li><b>Google Drive:</b> افصل الحساب من صفحة التخزين في رفيق. تبقى النسخة في حسابك حتى تحذفها.</li>
 <li><b>Supabase:</b> اضغط «فصل» في «إعدادات الذكاء والخصوصية».</li>
 <li><b>iCloud:</b> أوقف رفيق من إعدادات iCloud في جهازك.</li>
@@ -225,6 +225,7 @@ dd{margin:2px 0 0}
 <h2>تغيير هذه السياسة</h2>
 <p>إذا تغيّرت، نحدّث هذه الصفحة وتاريخها، ونكتب هنا ما تغيّر.</p>
 <ul>
+<li>2 يناير 2027: يقرأ رفيق من «صحة» أيضًا معدل التنفس، والأكسجين، ونبضك أثناء النوم، ومدة تمارينك، وحرارة المعصم من Apple Watch. وصار الربط المباشر بحسابك في Google Health في نسخ TestFlight التجريبية فقط، ولا تُرسل قراءاته إلى الذكاء الاصطناعي. ووُضّح أن هذه القراءات تبقى على جهازك بعد فصل الحساب.</li>
 <li>30 ديسمبر 2026: يكتب رفيق زيارات النادي وكؤوس الماء في «صحة» إذا شغّلت ذلك. وأُضيف المنبّه، ومزرعتي وحجب التطبيقات، وتمرين الذهن. وذُكرت مسارات المشي ونسخة Google Drive، وكانتا في رفيق منذ 28 ديسمبر. وصُحّح أن النسخة القديمة في Google Drive تبقى عند حفظ نسخة مكانها، وأن أرقام الجوال والبطاقات والبريد تُحذف أيضًا قبل الإرسال إلى الذكاء الاصطناعي. ولم يعد رفيق يقرأ تقويم iPhone.</li>
 <li>28 ديسمبر 2026: أُضيفت اليوميات.</li>
 <li>28 ديسمبر 2026: أُضيف سجل النادي.</li>
@@ -238,7 +239,7 @@ dd{margin:2px 0 0}
 
 <article id="en" lang="en" dir="ltr">
 <h1>Rafeeq Privacy Policy</h1>
-<p class="muted">Last updated: December 30, 2026</p>
+<p class="muted">Last updated: January 2, 2027</p>
 
 <h2>In short</h2>
 <ul>
@@ -263,10 +264,10 @@ dd{margin:2px 0 0}
 <dd><b>Why:</b> to record your expenses.</dd>
 <dd><b>Where:</b> your device and your own iCloud. The message text is not kept, and messages with verification codes are ignored.</dd></div>
 <div><dt>Health, with your permission</dt>
-<dd>Sleep, steps, resting heart rate, exercise minutes, and heart rate variability. They come from the Health app, from Google Health if you connect it, or from what you type. From the Health app only: the routes of your walks. From Google Health only: breathing rate, oxygen, and skin temperature during sleep.</dd>
+<dd>Sleep, steps, resting heart rate, heart rate during sleep, heart rate variability, breathing rate, oxygen, exercise minutes, how long your workouts took, the routes of your walks, and wrist temperature during sleep from an Apple Watch. They come from the Health app after you allow it, or from what you type. Some TestFlight test versions may also offer a direct connection to your Google Health account. It brings the same readings and skin temperature during sleep, without the routes of your walks.</dd>
 <dd><b>What Rafeeq writes into Health:</b> the time of a gym visit with the kind of training, and cups of water. It writes nothing until you switch that on yourself in Health settings, where each has its own switch. If you take back a cup or delete a visit while the switch is on, it is removed from Health too. If you turn the switch off, what was written before stays in Health.</dd>
 <dd><b>Why:</b> for your health summary and reviews. We do not use it for advertising or marketing.</dd>
-<dd><b>Where:</b> your device only, never iCloud. But if you open the Health section to the smart assistant and agree, a summary of your sleep, recovery, resting heart rate, steps, and water goes to the AI company you chose with every request you send.</dd></div>
+<dd><b>Where:</b> your device only, never iCloud. But if you open the Health section to the smart assistant and agree, a summary of your sleep, recovery, resting heart rate, steps, and water goes to the AI company you chose with every request you send. The summary leaves out what came straight from your Google Health account, and everything worked out from it. What the Google Health app wrote into the Health app counts as readings from the Health app, and is included.</dd></div>
 <div><dt>Location, with your permission</dt>
 <dd>The places you add, when you arrive, and how long you stay. If you allow location "Always", Rafeeq notices that you arrived even while it is closed.</dd>
 <dd><b>Why:</b> to show a place's tasks when you arrive, to remind you at the shop of what is missing, to record a prayer at the mosque, and for your weekly summary.</dd>
@@ -347,7 +348,7 @@ dd{margin:2px 0 0}
 
 <h3>Google (optional)</h3>
 <ul>
-<li><b>Google Health:</b> if you connect it, Rafeeq reads your sleep, activity, heart rate, breathing, oxygen, and skin temperature from it straight to your device. The permission is read only, and Rafeeq writes nothing to it.</li>
+<li><b>Google Health, in TestFlight test versions only:</b> if you connect it, Rafeeq reads your sleep, activity, heart rate, breathing, oxygen, and skin temperature from it straight to your device, to show your sleep, recovery, and activity. The permission is read only, and Rafeeq writes nothing to it. Rafeeq sends neither these readings nor anything worked out from them to AI or to any other company. The use of information received from the Google Health API will adhere to the <a href="https://developers.google.com/health/policies/health-api-developer-user-data-policy">Google Health API Developer and User Data Policy</a>, including the Limited Use requirements. The App Store version does not connect to your Google Health account. It reads what the Google Health app writes into the Health app, if you allow that.</li>
 <li><b>Google Drive:</b> if you choose it as your storage, Rafeeq uploads a copy of your data and its attachments to the "Rafeeq Backup" folder in your account, with the shared boards you make there. The journal is left out unless you include it. Health readings, keys, and the apps you block are never uploaded. If you save a new copy in place of one Rafeeq does not recognize, it keeps the old one in the same folder until you delete it. Rafeeq can open only what it made itself in your account.</li>
 <li><b>Google Maps links:</b> if you paste one, Rafeeq opens it to find the place, so the request goes to Google.</li>
 </ul>
@@ -387,7 +388,7 @@ dd{margin:2px 0 0}
 <ul>
 <li><b>Permissions:</b> in iPhone Settings, on Rafeeq's page. For Health: in the Health app.</li>
 <li><b>AI:</b> tap Take back in AI &amp; Privacy Settings.</li>
-<li><b>ChatGPT and Google Health:</b> sign out or disconnect in Rafeeq. We delete the permission from your device and ask the company to end it.</li>
+<li><b>ChatGPT and Google Health:</b> sign out or disconnect in Rafeeq. We delete the permission from your device and ask the company to end it. Readings that already came from Google Health stay on your device until you delete all your data in Rafeeq.</li>
 <li><b>Google Drive:</b> disconnect the account on Rafeeq's storage page. The copy stays in your account until you delete it.</li>
 <li><b>Supabase:</b> tap Disconnect in AI &amp; Privacy Settings.</li>
 <li><b>iCloud:</b> turn Rafeeq off in your device's iCloud settings.</li>
@@ -421,6 +422,7 @@ dd{margin:2px 0 0}
 <h2>Changes to this policy</h2>
 <p>If it changes, we update this page and its date, and write here what changed.</p>
 <ul>
+<li>January 2, 2027: Rafeeq also reads breathing rate, oxygen, heart rate during sleep, how long your workouts took, and wrist temperature from an Apple Watch from the Health app. The direct connection to your Google Health account is now in TestFlight test versions only, and its readings are not sent to AI. Clarified: these readings stay on your device after you disconnect.</li>
 <li>December 30, 2026: Rafeeq writes gym visits and cups of water into Health if you switch that on. The alarm, My farm with app blocking, and brain practice were added. Walking routes and the Google Drive copy are now named. Both had been in Rafeeq since December 28. Corrected: an old Google Drive copy stays when a new one takes its place, and phone numbers, card numbers, and email addresses are also removed before anything goes to the AI. Rafeeq no longer reads the iPhone's calendar.</li>
 <li>December 28, 2026: the journal was added.</li>
 <li>December 28, 2026: the gym log was added.</li>
